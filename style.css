@@ -1,0 +1,611 @@
+@font-face {
+  font-family: popins;
+  src: url(./Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: SoDoRegular;
+  src: url(./SoDoSans-Regular.fb96a065.woff);
+}
+@font-face {
+  font-family: SoDoSemi;
+  src: url(./SoDoSans-SemiBold.6aebdeb6.woff);
+}
+@font-face {
+  font-family: SoDoBold;
+  src: url(./SoDoSans-Bold.49f6eaa3.woff);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(247, 247, 242, 0.885);
+}
+
+nav {
+  width: 100%;
+  padding: 1.5rem 2rem;
+  display: flex;
+  gap: 2rem;
+}
+nav i {
+  display: none;
+}
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.85rem;
+  font-family: SoDoBold;
+  letter-spacing: 1.5px;
+  padding: 0.2rem 0.4rem;
+  transition: all ease 0.2s;
+}
+nav a:hover {
+  color: #188259;
+}
+nav svg {
+  width: 5%;
+}
+nav .menu {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .menu .items {
+  display: flex;
+  gap: 0.8rem;
+}
+nav .menu .actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3.5rem;
+}
+nav .menu .actions a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: SoDoSemi;
+  letter-spacing: normal;
+  gap: 0.5rem;
+}
+nav .menu .actions a .ri-map-pin-2-fill {
+  font-size: 1.5rem;
+}
+nav .menu .actions .btns {
+  display: flex;
+  gap: 1rem;
+}
+nav .menu .actions .btns button {
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid black;
+  background-color: transparent;
+}
+
+.message {
+  width: 100%;
+  background-color: #32462F;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  padding: 2.2rem 1rem;
+}
+.message .msg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.message .msg h1 {
+  font-weight: 600;
+  font-size: 1.23rem;
+  font-family: SoDoSemi;
+}
+.message .msg button {
+  padding: 0.5rem 0.8rem;
+  background-color: transparent;
+  border: 2px solid #fff;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+#first-page {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(138, 44, 44, 0.805);
+  margin-top: 3%;
+  display: flex;
+}
+#first-page .f-left {
+  width: 50%;
+  height: 100%;
+  background-image: url(./assets/coffee.webp);
+  background-size: cover;
+  background-position: center;
+}
+#first-page .r-right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+  padding: 2rem 5rem;
+  background-color: #5F4633;
+}
+#first-page .r-right #heading {
+  font-size: 3.2rem;
+  color: #fff;
+  line-height: 3.5rem;
+  font-family: SoDoSemi;
+  font-weight: 0;
+}
+#first-page .r-right p {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 500;
+  font-family: SoDoRegular;
+}
+#first-page .r-right button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: bold;
+  font-family: SoDoSemi;
+}
+
+#second-page {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(138, 44, 44, 0.805);
+  margin-top: 3%;
+  display: flex;
+  height: 100vh;
+}
+#second-page .s-left {
+  width: 50%;
+  height: 100%;
+  background-color: #32462F;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem 5rem;
+  text-align: center;
+  color: #fff;
+  gap: 2rem;
+}
+#second-page .s-left .heading {
+  font-size: 3.5rem;
+  line-height: 4rem;
+  font-family: SoDoSemi;
+}
+#second-page .s-left p {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 500;
+  font-family: SoDoRegular;
+}
+#second-page .s-left button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: bold;
+  font-family: SoDoSemi;
+}
+#second-page .s-right {
+  width: 50%;
+  height: 100%;
+  background-image: url(./assets/halloween.webp);
+  background-position: center;
+  background-size: cover;
+}
+
+#third-page {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(138, 44, 44, 0.805);
+  margin-top: 3%;
+  display: flex;
+}
+#third-page .t-left {
+  width: 50%;
+  height: 100%;
+  background-color: #006342;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+#third-page .t-left .image {
+  width: 100%;
+  height: 95%;
+  background-image: url(./assets/flight.jpg);
+  background-position: center;
+  background-size: cover;
+}
+#third-page .t-right {
+  width: 50%;
+  height: 100%;
+  background-color: #006342;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem 5.5rem;
+  text-align: center;
+  color: #fff;
+  gap: 1.5rem;
+}
+#third-page .t-right .heading {
+  font-size: 3.3rem;
+  line-height: 3.8rem;
+  font-weight: normal;
+  font-family: SoDoSemi;
+}
+#third-page .t-right p {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 500;
+  font-family: SoDoRegular;
+}
+#third-page .t-right button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #fff;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  color: #006342;
+  font-weight: bold;
+  font-family: SoDoSemi;
+}
+
+#fourth-page {
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(138, 44, 44, 0.805);
+  margin-top: 3%;
+  display: flex;
+  height: 65vh;
+  background-color: #D1D1AA;
+}
+#fourth-page .f-left {
+  width: 50%;
+  height: 100%;
+  background-color: #D1D1AA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 2rem 5rem;
+  text-align: center;
+  color: #32472F;
+  gap: 1rem;
+}
+#fourth-page .f-left .heading {
+  font-size: 1.5rem;
+  line-height: 4rem;
+  font-family: SoDoSemi;
+}
+#fourth-page .f-left p {
+  font-size: 1.2rem;
+  color: #32472F;
+  font-weight: 500;
+  font-family: SoDoRegular;
+}
+#fourth-page .f-left p span {
+  color: #32472F;
+  font-weight: bold;
+}
+#fourth-page .f-left button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: transparent;
+  border: 1px solid #32472F;
+  border-radius: 50px;
+  color: #32472F;
+  font-family: SoDoBold;
+}
+#fourth-page .f-right {
+  width: 50%;
+  height: 100%;
+  background-image: url(./assets/coffe2.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+#last-section {
+  width: 100%;
+  height: 100vh;
+  margin-top: 3%;
+}
+#last-section .socials {
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+}
+#last-section .socials .bg {
+  width: 35px;
+  height: 35px;
+  background-color: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#last-section .socials .bg:hover {
+  box-shadow: rgba(0, 0, 0, 0.808) 0px 5px 10px;
+}
+#last-section .socials .bg i {
+  font-size: 1.5rem;
+  color: white;
+}
+#last-section .navi {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 2rem;
+  gap: 0.8rem;
+}
+#last-section .navi a {
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  color: #000;
+  font-family: SoDoRegular;
+  font-size: 1rem;
+}
+#last-section .navi a:hover {
+  text-decoration: underline;
+}
+#last-section h5 {
+  padding: 1rem 2rem;
+  color: gray;
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  #first-page {
+    width: 100%;
+    height: 50vh;
+    background-color: #5F4633;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  #first-page .f-left {
+    width: 100%;
+    height: 60%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #first-page .r-right {
+    width: 100%;
+    height: 100%;
+  }
+  #first-page .r-right #heading {
+    font-size: 2rem;
+    line-height: 2rem;
+  }
+  #first-page .r-right p {
+    font-size: 1.5rem;
+  }
+  #second-page {
+    width: 100%;
+    height: 35vh;
+    background-color: #5F4633;
+    display: flex;
+  }
+  #second-page .s-left {
+    width: 100%;
+    height: 100%;
+    padding: 1.4rem 1.8rem;
+  }
+  #second-page .s-left .heading {
+    font-size: 1.8rem;
+    line-height: 2rem;
+  }
+  #second-page .s-left p {
+    font-size: 1.5rem;
+  }
+  #second-page .s-right {
+    width: 100%;
+    height: 100%;
+  }
+  #third-page {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #006342;
+  }
+  #third-page .t-left {
+    width: 100%;
+    height: 65%;
+  }
+  #third-page .t-left .image {
+    width: 100%;
+    height: 100%;
+  }
+  #third-page .t-right {
+    width: 100%;
+    padding: 1rem 1.5rem;
+  }
+  #third-page .t-right .heading {
+    font-size: 1.6rem;
+    line-height: 2rem;
+  }
+  #third-page .t-right p {
+    font-size: 1.2rem;
+  }
+  #fourth-page {
+    width: 100%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D1D1AA;
+  }
+  #fourth-page .f-left {
+    width: 100%;
+    height: 100%;
+    padding: 1rem 2rem;
+    gap: 1.2rem;
+  }
+  #fourth-page .f-left .heading {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  #fourth-page .f-left p {
+    font-size: 1.2rem;
+  }
+  #fourth-page .f-right {
+    width: 100%;
+    height: 65%;
+  }
+}
+@media (max-width: 600px) {
+  nav {
+    padding: 0.8rem 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  nav i {
+    display: block;
+    font-size: 1.45rem;
+    color: gray;
+  }
+  nav svg {
+    width: 12%;
+  }
+  nav .menu {
+    display: none;
+  }
+  .message .msg h1 {
+    font-size: 1rem;
+  }
+  .message .msg button {
+    font-size: 1rem;
+  }
+  #first-page {
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  #first-page .f-left {
+    width: 100%;
+    height: 45%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  #first-page .r-right {
+    width: 100%;
+    height: 55%;
+    padding: 1rem 1.5rem;
+    gap: 1.5rem;
+  }
+  #first-page .r-right #heading {
+    font-size: 2rem;
+  }
+  #first-page .r-right p {
+    font-size: 1.4rem;
+  }
+  #second-page {
+    background-color: #000;
+    width: 100%;
+    height: 90%;
+    flex-direction: column-reverse;
+  }
+  #second-page .s-left {
+    width: 100%;
+    height: 60%;
+    padding: 1rem 1.5rem;
+    gap: 1rem;
+  }
+  #second-page .s-left .heading {
+    font-size: 1.8rem;
+  }
+  #second-page .s-left p {
+    font-size: 1.4rem;
+  }
+  #second-page .s-right {
+    width: 100%;
+    height: 40%;
+    padding: 1rem 1.5rem;
+  }
+  #third-page {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+  #third-page .t-left {
+    width: 100%;
+    height: 40%;
+    gap: 1rem;
+  }
+  #third-page .t-left .image {
+    width: 100%;
+    height: 100%;
+  }
+  #third-page .t-right {
+    width: 100%;
+    height: 60%;
+    padding: 1rem 1.8rem;
+    gap: 1.5rem;
+  }
+  #third-page .t-right .heading {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  #third-page .t-right p {
+    font-size: 1.2rem;
+  }
+  #fourth-page {
+    height: 65vh;
+    flex-direction: column-reverse;
+  }
+  #fourth-page .f-left {
+    width: 100%;
+    height: 60%;
+    padding: 1rem 1.8rem;
+    gap: 0.7rem;
+  }
+  #fourth-page .f-left .heading {
+    font-size: 1.2rem;
+    line-height: 2rem;
+  }
+  #fourth-page .f-left p {
+    font-size: 1rem;
+  }
+  #fourth-page .f-right {
+    width: 100%;
+    height: 40%;
+  }
+}/*# sourceMappingURL=style.css.map */
